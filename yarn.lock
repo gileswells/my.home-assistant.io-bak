@@ -307,9 +307,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rollup/plugin-commonjs@npm:^29.0.0":
-  version: 29.0.0
-  resolution: "@rollup/plugin-commonjs@npm:29.0.0"
+"@rollup/plugin-commonjs@npm:^29.0.1":
+  version: 29.0.1
+  resolution: "@rollup/plugin-commonjs@npm:29.0.1"
   dependencies:
     "@rollup/pluginutils": ^5.0.1
     commondir: ^1.0.1
@@ -323,7 +323,7 @@ __metadata:
   peerDependenciesMeta:
     rollup:
       optional: true
-  checksum: 308fd9880c1e2b6ed5a3b717e44d353d0e31288757fbadb118fe363804dede6db31e689f02253a612f08f304dba2afc735eca9b5208e17a94840cc30bf1c17e0
+  checksum: 02f24b6b6ca595392bbeacfc2840b04ec4964d64b3df7bf61fa16e548f5de70e4562c24e274e74f1080199762abbd6f428ca8808c2c8fe71bb4f7c38df82506a
   languageName: node
   linkType: hard
 
@@ -3242,7 +3242,7 @@ __metadata:
     "@11ty/eleventy": ^3.1.2
     "@braintree/sanitize-url": ^7.1.1
     "@material/web": ^2.4.1
-    "@rollup/plugin-commonjs": ^29.0.0
+    "@rollup/plugin-commonjs": ^29.0.1
     "@rollup/plugin-json": ^6.1.0
     "@rollup/plugin-node-resolve": ^16.0.3
     "@rollup/plugin-typescript": ^12.3.0
